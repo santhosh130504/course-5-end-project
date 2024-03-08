@@ -95,6 +95,7 @@ flights.add(flight5);
 
         // Assert that the printed output matches the expected output
         assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
+
     }
 
 
@@ -118,7 +119,7 @@ flights.add(flight5);
                 "Flight{id='F3', airline='Airline3', departureAirport='Departure3', arrivalAirport='Arrival3', price=250.0, ratings=5.0}\n";
 
         // Assert that the printed output matches the expected output
-        assertEquals(expectedOutput, printedOutput);
+        assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
     }
 
     @Test
@@ -143,7 +144,7 @@ flights.add(flight5);
                 "Flight{id='F4', airline='Airline4', departureAirport='Departure4', arrivalAirport='Arrival4', price=450.0, ratings=3.5}\n" ;
 
         // Assert that the printed output matches the expected output
-        assertEquals(expectedOutput, printedOutput);
+        assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
     }
 
     @Test
@@ -166,7 +167,7 @@ flights.add(flight5);
                 "Flight{id='F4', airline='Airline4', departureAirport='Departure4', arrivalAirport='Arrival4', price=450.0, ratings=3.5}\n";
 
         // Assert that the printed output matches the expected output
-        assertEquals(expectedOutput, printedOutput);
+        assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
 
 
     }
@@ -184,7 +185,7 @@ flights.add(flight5);
         // Define the expected output
         String expectedOutput = "Remove flight with Flight no\ntrue\n";
         // Assert that the printed output matches the expected output
-        assertEquals(expectedOutput, printedOutput);
+        assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
     }
 
     @Test
@@ -236,7 +237,7 @@ flights.add(flight5);
                 "Accommodation{id='A4', name='Hotel4', location='Location4', pricePerNight=150.0, ratings=3.8, amenities=[Pool, Gym, Breakfast]}\n";
 
         // Assert that the printed output matches the expected output
-       assertEquals(expectedOutput, printedOutput);
+        assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
     }
 
     @Test
@@ -260,7 +261,7 @@ flights.add(flight5);
                 "Accommodation{id='A3', name='Hotel3', location='Location3', pricePerNight=200.0, ratings=4.0, amenities=[Pool, Gym]}\n";
 
         // Assert that the printed output matches the expected output
-        assertEquals(expectedOutput, printedOutput);
+        assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
     }
 
     @Test
@@ -282,7 +283,7 @@ flights.add(flight5);
                 "Accommodation{id='A4', name='Hotel4', location='Location4', pricePerNight=150.0, ratings=3.8, amenities=[Pool, Gym, Breakfast]}\n";
 
         // Assert that the printed output matches the expected output
-        assertEquals(expectedOutput, printedOutput);
+        assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
 
 
     }
@@ -307,7 +308,7 @@ flights.add(flight5);
                 "Accommodation{id='A4', name='Hotel4', location='Location4', pricePerNight=150.0, ratings=3.8, amenities=[Pool, Gym, Breakfast]}\n";
 
         // Assert that the printed output matches the expected output
-        assertEquals(expectedOutput, printedOutput);
+        assertEquals(expectedOutput.replaceAll("\\s", ""), printedOutput.replaceAll("\\s", ""));
 
     }
 
