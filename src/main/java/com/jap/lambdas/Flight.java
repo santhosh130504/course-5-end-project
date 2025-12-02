@@ -5,7 +5,6 @@ package com.jap.lambdas;
  */
 public class Flight {
 
-    // Declare attributes: id, airline, departureAirport, arrivalAirport, price, ratings
     private String id;
     private String airline;
     private String departureAirport;
@@ -13,10 +12,9 @@ public class Flight {
     private double price;
     private double ratings;
 
-    // Constructor
     public Flight(String id, String airline, String departureAirport, String arrivalAirport,
                   double price, double ratings) {
-        // Initialize attributes with provided values
+
         this.id = id;
         this.airline = airline;
         this.departureAirport = departureAirport;
@@ -24,9 +22,6 @@ public class Flight {
         this.price = price;
         this.ratings = ratings;
     }
-
-    // Getters and Setters
-
 
     public String getId() {
         return id;
@@ -72,15 +67,10 @@ public class Flight {
         this.price = price;
     }
 
-    //modify the return statement to return the price.
     public double getPrice() {
         return price;
     }
 
-    // toString method
-
-
-    @Override
     public String toString() {
         return "Flight{" +
                 "id='" + id + '\'' +
